@@ -1,0 +1,26 @@
+# Build and publish outputs
+native-v2/build/
+publish*/
+*.exe
+*.dll
+*.lib
+*.obj
+*.res
+*.zip
+
+# Downloaded third-party dependencies
+vendor/
+
+# Runtime and user data
+Data/
+**/Data/Rime/user/
+*.userdb/
+*.userdb.old/
+*.log
+
+# IDE and OS files
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

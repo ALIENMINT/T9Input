@@ -1,0 +1,13 @@
+# Imports dictionaries from rime_wanxiang:
+# https://github.com/amzxyz/rime_wanxiang
+# Source commit: 403c45c0e260e53fd8b73d7c08750efb626ab95d
+# License: CC BY 4.0
+# Changes: T9Input-specific wrapper name and selected import tables.
+---
+name: t9input_wanxiang
+version: "2026.06"
+sort: by_weight
+import_tables:
+  - dicts/zi
+  - dicts/jichu
+...

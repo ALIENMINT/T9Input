@@ -1,0 +1,101 @@
+# category	text	pinyin
+char	你	ni
+char	我	wo
+char	他	ta
+char	她	ta
+char	的	de
+char	是	shi
+char	不	bu
+char	了	le
+char	在	zai
+char	有	you
+char	这	zhe
+char	那	na
+char	人	ren
+char	中	zhong
+char	国	guo
+char	大	da
+char	小	xiao
+char	好	hao
+char	明	ming
+char	天	tian
+char	上	shang
+char	课	ke
+char	来	lai
+char	去	qu
+char	看	kan
+word	你好	ni hao
+word	明天	ming tian
+word	今天	jin tian
+word	昨天	zuo tian
+word	上课	shang ke
+word	下课	xia ke
+word	开始	kai shi
+word	结束	jie shu
+word	工作	gong zuo
+word	学习	xue xi
+word	学校	xue xiao
+word	老师	lao shi
+word	学生	xue sheng
+word	朋友	peng you
+word	家人	jia ren
+word	手机	shou ji
+word	电脑	dian nao
+word	时间	shi jian
+word	天气	tian qi
+word	吃饭	chi fan
+word	回家	hui jia
+word	知道	zhi dao
+word	可以	ke yi
+word	没有	mei you
+word	谢谢	xie xie
+long	明天上课	ming tian shang ke
+long	今天开始	jin tian kai shi
+long	开始工作	kai shi gong zuo
+long	开始学习	kai shi xue xi
+long	下班回家	xia ban hui jia
+long	天气很好	tian qi hen hao
+long	中国人民	zhong guo ren min
+long	手机电脑	shou ji dian nao
+long	老师同学	lao shi tong xue
+long	学习时间	xue xi shi jian
+long	工作时间	gong zuo shi jian
+long	明天天气	ming tian tian qi
+long	今天晚上	jin tian wan shang
+long	明天早上	ming tian zao shang
+long	回家吃饭	hui jia chi fan
+long	你好朋友	ni hao peng you
+long	非常感谢	fei chang gan xie
+long	没有问题	mei you wen ti
+long	可以开始	ke yi kai shi
+long	我们一起	wo men yi qi
+long	你们知道	ni men zhi dao
+sentence	明天开始上课	ming tian kai shi shang ke
+sentence	今天开始工作	jin tian kai shi gong zuo
+sentence	我们一起学习	wo men yi qi xue xi
+sentence	明天天气很好	ming tian tian qi hen hao
+sentence	下班以后回家	xia ban yi hou hui jia
+sentence	回家以后吃饭	hui jia yi hou chi fan
+sentence	老师开始上课	lao shi kai shi shang ke
+sentence	学生开始学习	xue sheng kai shi xue xi
+sentence	今天工作结束	jin tian gong zuo jie shu
+sentence	明天继续工作	ming tian ji xu gong zuo
+sentence	我们明天见面	wo men ming tian jian mian
+sentence	你知道怎么做	ni zhi dao zen me zuo
+sentence	这个问题很好	zhe ge wen ti hen hao
+sentence	我现在回家	wo xian zai hui jia
+sentence	他正在工作	ta zheng zai gong zuo
+sentence	她正在学习	ta zheng zai xue xi
+sentence	大家一起吃饭	da jia yi qi chi fan
+sentence	今天没有时间	jin tian mei you shi jian
+sentence	明天有时间吗	ming tian you shi jian ma
+sentence	非常感谢大家	fei chang gan xie da jia
+sentence	我们可以开始	wo men ke yi kai shi
+sentence	请问你在哪里	qing wen ni zai na li
+sentence	我不知道原因	wo bu zhi dao yuan yin
+sentence	这个方法可以	zhe ge fang fa ke yi
+sentence	电脑出现问题	dian nao chu xian wen ti
+sentence	手机没有电了	shou ji mei you dian le
+sentence	今天晚上回家	jin tian wan shang hui jia
+sentence	明天早上上课	ming tian zao shang shang ke
+sentence	工作完成以后	gong zuo wan cheng yi hou

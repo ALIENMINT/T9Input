@@ -1,0 +1,40 @@
+# Adapted for numeric-keypad T9 input from rime_wanxiang:
+# https://github.com/amzxyz/rime_wanxiang
+# Source commit: 403c45c0e260e53fd8b73d7c08750efb626ab95d
+# License: CC BY 4.0
+# Changes: T9 spelling algebra, six-item menu, and T9Input-specific names.
+schema:
+  schema_id: t9input_wanxiang
+  name: T9Input Wanxiang
+  version: "2026.06"
+
+engine:
+  processors: [speller, selector, navigator, express_editor]
+  segmentors: [ascii_segmentor, abc_segmentor, fallback_segmentor]
+  translators: [script_translator]
+  filters: [uniquifier]
+
+speller:
+  alphabet: "23456789'"
+  initials: "23456789"
+  delimiter: " '"
+  algebra:
+    - xform/^(.*);.*$/$1/
+    - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜüńňǹḿm̀/aaaaooooeeeeiiiiuuuuvvvvvnnnmmm/
+    - derive/^ng$/eng/
+    - xform/^n$/en/
+    - xform/^m$/me/
+    - derive/^([nl])ve$/$1ue/
+    - derive/^([jqxy])u/$1v/
+    - xlit/abcdefghijklmnopqrstuvwxyz/22233344455566677778889999/
+
+translator:
+  dictionary: t9input_wanxiang
+  prism: t9input_wanxiang
+  enable_completion: true
+  enable_user_dict: true
+  enable_sentence: true
+  spelling_hints: 10
+
+menu:
+  page_size: 6
